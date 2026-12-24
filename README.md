@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Akram Laissaoui, Decision Intelligence: AI × Operations Research. Industrial PhD, Renault Group × INSA Lyon.">
+  <img src="assets/banner-light.svg" width="100%" alt="Akram Laissaoui, Decision Intelligence: AI × Operations Research. AI predicts, OR optimizes, the team decides. Industrial PhD, Renault Group × INSA Lyon.">
 </picture>
 
 I build AI and optimization tools that operations teams use to make decisions. Right now that means production planning in Renault Group's supply chain.

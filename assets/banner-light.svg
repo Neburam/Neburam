@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Akram Laissaoui, decision intelligence: AI and operations research. A point moves along a cost curve and settles on the right decision.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-label="Akram Laissaoui, decision intelligence. AI predicts, operations research optimizes, the team decides.">
 <style>
 .h{font:500 56px Georgia,"Times New Roman",serif;letter-spacing:-1px;fill:#1F3A5F}
-.s{font:600 21px "Segoe UI",system-ui,-apple-system,sans-serif;fill:#1D776C}
+.s{font:600 20px "Segoe UI",system-ui,-apple-system,sans-serif;fill:#1D8074}
 .p{font:400 17px "Segoe UI",system-ui,-apple-system,sans-serif;fill:#59636E}
-.l{font:600 16px "Segoe UI",system-ui,-apple-system,sans-serif}
-.still{display:none}
-@media (prefers-reduced-motion:reduce){.move{display:none}.still{display:block}}
+.v{font:600 20px "Segoe UI",system-ui,-apple-system,sans-serif;fill:#1F3A5F}
+.w{font:400 16px "Segoe UI",system-ui,-apple-system,sans-serif;fill:#59636E}
+.r1,.r2{opacity:0}
+@keyframes hist{0%,2%{stroke-dashoffset:1;opacity:0}2.1%{stroke-dashoffset:1;opacity:1}12%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}@keyframes fan{0%,12%{opacity:0}19%,94%{opacity:1}98%,100%{opacity:0}}@keyframes t1{0%,0%{opacity:0.35}3%,94%{opacity:1}98%,100%{opacity:0.35}}@keyframes go1{0%,20%{stroke-dashoffset:1;opacity:0}20.1%{stroke-dashoffset:1;opacity:1}25%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}@keyframes t2{0%,24%{opacity:0.35}27%,94%{opacity:1}98%,100%{opacity:0.35}}@keyframes r1{0%,27%{stroke-dashoffset:1;opacity:0}27.1%{stroke-dashoffset:1;opacity:1}34%{stroke-dashoffset:0;opacity:1}38%,100%{stroke-dashoffset:0;opacity:0}}@keyframes r2{0%,37%{stroke-dashoffset:1;opacity:0}37.1%{stroke-dashoffset:1;opacity:1}44%{stroke-dashoffset:0;opacity:1}48%,100%{stroke-dashoffset:0;opacity:0}}@keyframes best{0%,47%{stroke-dashoffset:1;opacity:0}47.1%{stroke-dashoffset:1;opacity:1}55%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}@keyframes go2{0%,57%{stroke-dashoffset:1;opacity:0}57.1%{stroke-dashoffset:1;opacity:1}62%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}@keyframes t3{0%,61%{opacity:0.35}64%,94%{opacity:1}98%,100%{opacity:0.35}}@keyframes disc{0%,61%{opacity:0}65%,94%{opacity:1}98%,100%{opacity:0}}@keyframes tick{0%,65%{stroke-dashoffset:1;opacity:0}65.1%{stroke-dashoffset:1;opacity:1}70%,94%{stroke-dashoffset:0;opacity:1}98%,100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:no-preference){.hist{animation:hist 9s linear infinite}.fan{animation:fan 9s linear infinite}.t1{animation:t1 9s linear infinite}.go1{animation:go1 9s linear infinite}.t2{animation:t2 9s linear infinite}.r1{animation:r1 9s linear infinite}.r2{animation:r2 9s linear infinite}.best{animation:best 9s linear infinite}.go2{animation:go2 9s linear infinite}.t3{animation:t3 9s linear infinite}.disc{animation:disc 9s linear infinite}.tick{animation:tick 9s linear infinite}}
 </style>
 <text class="h" x="4" y="98">Akram Laissaoui</text>
 <text class="s" x="6" y="138">Decision Intelligence · AI × Operations Research</text>
 <text class="p" x="6" y="170">Industrial PhD, Renault Group × INSA Lyon</text>
-<path d="M560 60Q655 210 720 210V222H560Z" fill="#C8553D" opacity=".16"/>
-<path d="M720 210Q785 210 880 60V222H720Z" fill="#D98E2B" opacity=".18"/>
-<path d="M560 222H880" stroke="#D1D9E0" stroke-width="1.5"/>
-<path id="c" d="M560 60Q655 210 720 210Q785 210 880 60" fill="none" stroke="#1F3A5F" stroke-width="2.5"/>
-<text class="l" x="560" y="38" fill="#C8553D">Lost sales</text>
-<text class="l" x="880" y="38" text-anchor="end" fill="#9A5B12">Overtime</text>
-<g class="move">
-<g><circle r="10" fill="#D98E2B" stroke="#FFFFFF" stroke-width="3"><animate attributeName="fill" dur="9s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;.18;.35;.5;.95" values="#C8553D;#D98E2B;#C8553D;#1D776C;#C8553D"/></circle>
-<animateMotion dur="9s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.08;.28;.42;.52;.93;1" keyPoints=".08;.08;.84;.32;.5;.5;.08" keySplines="0 0 1 1;.4 0 .3 1;.4 0 .3 1;.4 0 .3 1;0 0 1 1;.4 0 .3 1"><mpath href="#c"/></animateMotion></g>
-<text class="l" x="720" y="172" text-anchor="middle" fill="#1D776C" opacity="0">The right call<animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;.51;.55;.91;.94;1" values="0;0;1;1;0;0"/></text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M496 58V148H604" stroke="#D1D9E0" stroke-width="2"/>
+<g class="fan"><path d="M556 108L602 62V136Z" fill="#1D8074" opacity=".22"/><path d="M556 108L602 96" stroke="#1D8074" stroke-width="3" stroke-dasharray="1 6"/></g>
+<path class="hist" pathLength="1" stroke-dasharray="1" d="M502 130L514 112L526 124L540 94L556 108" stroke="#1F3A5F" stroke-width="3"/>
+<path d="M616 105h22m-7-6 7 6-7 6" stroke="#D1D9E0" stroke-width="2.5"/><path class="go1" pathLength="1" stroke-dasharray="1" d="M616 105h22m-7-6 7 6-7 6" stroke="#1D8074" stroke-width="2.5"/>
+<path d="M652 105L688 65M652 105L688 105M652 105L688 145M688 65L724 82M688 105L724 82M688 105L724 128M688 145L724 128M724 82L760 105M724 128L760 105" stroke="#D1D9E0" stroke-width="2"/>
+<path class="r1" pathLength="1" stroke-dasharray="1" d="M652 105L688 65L724 82L760 105" stroke="#D98E2B" stroke-width="4"/>
+<path class="r2" pathLength="1" stroke-dasharray="1" d="M652 105L688 145L724 128L760 105" stroke="#D98E2B" stroke-width="4"/>
+<path class="best" pathLength="1" stroke-dasharray="1" d="M652 105L688 105L724 82L760 105" stroke="#1D8074" stroke-width="5"/>
+<path d="M774 105h22m-7-6 7 6-7 6" stroke="#D1D9E0" stroke-width="2.5"/><path class="go2" pathLength="1" stroke-dasharray="1" d="M774 105h22m-7-6 7 6-7 6" stroke="#1D8074" stroke-width="2.5"/>
+<circle cx="846" cy="105" r="37" stroke="#D1D9E0" stroke-width="2"/>
+<circle class="disc" cx="846" cy="105" r="38" fill="#1D8074"/>
+<path class="tick" pathLength="1" stroke-dasharray="1" d="M829 106L841 118L864 93" stroke="#fff" stroke-width="6"/>
 </g>
-<g class="still"><circle cx="720" cy="210" r="10" fill="#1D776C" stroke="#FFFFFF" stroke-width="3"/><text class="l" x="720" y="172" text-anchor="middle" fill="#1D776C">The right call</text></g>
+<g fill="#1F3A5F"><circle cx="652" cy="105" r="5"/><circle cx="688" cy="65" r="5"/><circle cx="688" cy="105" r="5"/><circle cx="688" cy="145" r="5"/><circle cx="724" cy="82" r="5"/><circle cx="724" cy="128" r="5"/><circle cx="760" cy="105" r="5"/></g>
+<g class="t1" text-anchor="middle"><text class="v" x="550" y="190">Predict</text><text class="w" x="550" y="212">AI</text></g>
+<g class="t2" text-anchor="middle"><text class="v" x="706" y="190">Optimize</text><text class="w" x="706" y="212">OR</text></g>
+<g class="t3" text-anchor="middle"><text class="v" x="846" y="190">Decide</text><text class="w" x="846" y="212">Team</text></g>
 </svg>
